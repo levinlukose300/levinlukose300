@@ -1,6 +1,6 @@
 # Hi, I'm Levin 👋
 
-🎓 Computer Science student
+🎓 Computer Science student | AI | Software Engineering
 
 💻 Computer Science student with a passion for building full-stack web applications and exploring AI-powered solutions. I'm currently developing projects with the MERN stack while continuously expanding my skills through personal projects and new technologies.
 ## 🚀 About Me
@@ -29,13 +29,20 @@
 
 ## 📂 Featured Projects
 
-- 🤖 AI Resume Builder
-- 🎫 Event Ticket Booking System
-- 📚 AI Notes Summarizer *(Coming Soon)*
+### 📄 [AI Resume Builder](https://github.com/levinlukose300/resume-builder)
+An AI-powered resume builder built with React, Node.js, Express, and MongoDB that helps users create professional resumes using AI-generated content, customize templates, and export resumes as PDFs.
+
+### 📋 [Management System](https://github.com/levinlukose300/management-system)
+This repository contains a Java assignment for managing a simple image album library. It includes classes for image records, image management, menu-driven navigation, and test classes for validation.
+
+### 📊 [Data Analytics Dashboard](https://github.com/levinlukose300/data-analytics)
+A web-based data analytics dashboard based on college graduates that visualizes and analyzes data using interactive charts and graphs. The project focuses on transforming raw data into meaningful insights through data visualization and reporting.
+
+
 
 ## 📫 Connect with Me
 
-- LinkedIn: *(Add your LinkedIn URL)*
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/levin-lukose-5021a3344/)
 
 ---
 
