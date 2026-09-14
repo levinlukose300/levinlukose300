@@ -35,7 +35,7 @@ An AI-powered resume builder built with React, Node.js, Express, and MongoDB tha
 ### 📋 [Management System](https://github.com/levinlukose300/management-system)
 This repository contains a Java assignment for managing a simple image album library. It includes classes for image records, image management, menu-driven navigation, and test classes for validation.
 
-### 📊 [Data Analytics Dashboard](https://github.com/levinlukose300/data-analytics)
+### 📊 [Data Analytics Project](https://github.com/levinlukose300/data-analytics)
 A web-based data analytics dashboard based on college graduates that visualizes and analyzes data using interactive charts and graphs. The project focuses on transforming raw data into meaningful insights through data visualization and reporting.
 
 
